@@ -1,0 +1,253 @@
+# id|an|zi|domenii|descriere
+# an: negativ = î.Hr.; "~" = aproximativ; "a/b" = oricare; "a..b" = interval
+# domenii: pr=Pravile an=Antichitate rd=Roma și Dacia bz=Bizanț tr=Țările Române
+#          fr=Fanarioți și reforme mo=România modernă co=Constituții și drepturi
+#          rz=Războaie și tratate cu=Cultură și personalități
+1|-795||an|Potrivit legendei, regele Caran unifică imperiul macedonian
+2|-514||an,rz|Regele persan Darius I merge în expediție împotriva sciților din stepele nord-pontice. După Herodot, toate neamurile s-au supus, cu excepția geților, care au opus rezistență, fiind însă înfrânți|
+3|~-500||an|Formarea primului regat trac (odrizii) de către regele Teres
+4|-356||an,cu|Se naște Alexandru Macedon
+5|~-350||an,rz|Filip al II-lea al Macedoniei cucerește regatul odrizilor
+6|-323||an,cu|Moare Alexandru Macedon
+7|-168||an,rd|Regatul Iliriei e cucerit de romani
+8|-168||an,rd,rz|E înfrânt Perseu, ultimul rege macedonean, care va muri în captivitate 2 ani mai târziu
+9|-167||an,rd|Regatul Epirului e cucerit de romani
+10|-146||an,rd|Regatul Macedoniei ajunge în totalitate sub ocupație romană
+11|-76/-74||an,rd|Regatul dardanilor e cucerit de romani
+12|-64||an,rd|Regatul Pontului devine provincie romană
+13|-27||rd|Augustus devine primul împărat roman
+14|14||rd|Augustus moare
+15|14||rd|Tiberius devine împărat roman
+16|37||rd|Tiberius moare
+17|37||rd|Caligula devine împărat roman
+18|41||rd|Caligula moare
+19|41||rd|Claudius devine împărat roman
+20|46||rd,an|Regatul odrizilor e cucerit de romani
+21|54||rd|Claudius moare
+22|54||rd|Nero devine împărat roman
+23|68||rd|Nero moare
+24|81||rd|Domițian devine conducătorul Imperiului Roman
+25|85||rd,rz|Iscarea conflictului dintre Domițian și Decebal
+26|89||rd,rz|Tratatul de pace dintre Decebal și Domițian, prin care Dacia devine stat clientelar Romei
+27|96||rd|Moare Domițian
+28|96||rd|Nerva devine conducătorul Imperiului Roman
+29|98||rd|Moare Nerva
+30|98||rd|Traian preia conducerea Imperiului Roman
+31|106||rd,rz|Regatul lui Decebal e cucerit de romani
+32|117||rd|Moare Traian
+33|117||rd|Hadrian preia conducerea Imperiului Roman
+34|117||rd|Hadrian abandonează din Dacia Augusta sudul Moldovei și cea mai mare parte a câmpiei muntene (greu de apărat)
+35|117||rd|Hadrian împarte Dacia Augusta rămasă în Dacia Inferioară și Dacia Superioară
+36|124||rd|Hadrian formează Dacia Porolissensis, abandonând din Dacia Superioară teritoriul de la nord de Arieș și Mureșul superior
+37|138||rd|Moare Hadrian
+38|138||rd|Antoninus Pius devine conducătorul Imperiului Roman
+39|161||rd|Moare Antoninus Pius
+40|161||rd|Marcus Aurelius devine împărat roman
+41|167|29 mai|rd|Ultima dată înscrisă în triptice
+42|168||rd|Marcus Aurelius unește Dacia Superioară cu Dacia Inferioară în Dacia Apulensis
+43|169||rd|Se formează Dacia Malvensis
+44|180||rd|Marcus Aurelius moare
+45|212||rd,co|Edictul împăratului Caracalla (Constitutio Antoniniana), prin care toți locuitorii imperiului devin cetățeni romani (cu excepția latinilor iuniani și peregrinilor dediticii)
+46|271/275||rd|Retragerea Aureliană
+47|285||rd|Constituțiunea lui Dioclețian prin care se interzice înfrățirea dintre peregrini
+48|306||rd,bz|Constantin cel Mare devine împărat roman
+49|337||rd,bz|Constantin cel Mare moare
+50|395||rd,bz|Imperiul Roman se împarte în Imperiul Roman de Apus și de Răsărit
+51|424||rd,bz|Constituțiunea sub Honorius și Theodosius al II-lea, prin care praescriptio longissimi temporis se reduce de la 40 la 30 de ani
+52|476||rd|Imperiul Roman de Apus cade
+53|527||bz|Iustinian devine împărat roman
+54|528||bz|Schimbarea praescriptio longissimi temporis în funcție de buna-credință
+55|529||bz|Codex vetus
+56|531||bz|Iustinian unifică usucapio cu praescriptio longi temporis
+57|533||bz|Digesta
+58|533||bz|Institutiones
+59|533||bz|Novellae (după acest an)
+60|534||bz|Codex repetitae praelectionis
+61|565||bz|Iustinian moare
+62|610||bz|Heraclie devine împărat roman
+63|641||bz|Heraclie moare
+64|685..695||bz,pr|Nomos Georgikós (Codul agrar / Legiuirea agrară), sub împăratul Iustinian al II-lea
+65|741||bz,pr|Eklogé tōn nómōn (Ecloga / Selecția legilor), sub împărații Leon al III-lea Isaurul și Constantin al V-lea Copronimul
+66|870..879||bz,pr|Prócheiros Nómos (Prohironul / Manualul de legi), sub Vasile I Macedoneanul și fiii coîmpărați Constantin și Leon
+67|879..886||bz,pr|Epanagoge (Întoarcerea) sau, oficial, Eisagoga (Introducerea în drept), sub Vasile I Macedoneanul și fiii coîmpărați Leon și Alexandru
+68|913||bz|Constantin al VII-lea Porfirogenetul devine împărat, cel care i-a numit pe locuitorii din spațiul românesc „romani”
+69|920||bz,pr|Sinodul endemic de la Constantinopol, în care s-a oficializat Sintagma lui Fotie
+70|959||bz|Constantin al VII-lea Porfirogenetul moare
+71|968||bz,rz|Declanșarea războiului ruso-bizantin în care trupele rușilor erau ajutate cu cereale de agricultori români
+72|971||bz,rz|Finalul războiului ruso-bizantin
+73|1208||tr|Prima consemnare a probei fierului roșu în Registrul de la Oradea
+74|1215||co|Magna Charta Libertatum
+75|1234||tr|Scrisoarea papei Grigore al IX-lea către Bela, în care se plânge de succesele misionare ale celor pe care îi numea pseudoepiscopi ortodocși ai vlahilor
+76|1235||tr|Ultima consemnare a probei fierului roșu în Registrul de la Oradea
+77|1241||tr,rz|Marea invazie mongolă în spațiul românesc
+78|1247||tr|Diploma Cavalerilor Ioaniți
+79|1330|9–12 noiembrie|tr,rz|Bătălia de la Posada
+80|1335||bz,pr|Sintagma (Tratatul) alfabetică, de Matei Vlastares
+81|1345||bz,pr|Hexabiblos (Cele 6 cărți), de Constantin Armenopol
+82|1354||tr|Înființarea Mitropoliei Ungrovlahiei
+83|1358||tr,cu|Cronica pictată de la Viena
+84|1359||tr|Dragoș din Bedeu, primul descălecat al Moldovei
+85|1359||tr|Recunoașterea Mitropoliei Ungrovlahiei de către Patriarhia de la Constantinopol
+86|1363||tr|Bogdan din Cuhea, al doilea descălecat al Moldovei
+87|1382||tr,cu|Cronica ungurilor, de Ioan de Târnave
+88|1386||tr|Începutul primei domnii a lui Mircea cel Bătrân
+89|1388||tr|Mircea cel Bătrân încorporează Dobrogea în Muntenia
+90|1388||tr|Iosif, din familia Mușatinilor, e uns ca mitropolit
+91|1394||tr|Finalul primei domnii a lui Mircea cel Bătrân
+92|1397||tr|Începutul celei de-a doua domnii a lui Mircea cel Bătrân
+93|1401||tr|Iosif e recunoscut ca mitropolit de Patriarhia de la Constantinopol
+94|1418||tr|Mircea cel Bătrân moare
+95|1420||tr,rz|Raiaua otomană de la Giurgiu
+96|1420||tr,rz|Raiaua otomană de la Turnu
+97|1452||tr,pr|Pravila de la Târgoviște, a grămăticului Dragomir, din porunca domnului Vladislav al II-lea
+98|1453||bz,rz|Căderea Imperiului Roman de Răsărit
+99|1474||tr,pr|Pravila de la Mănăstirea Neamțului, de ieromonahul Ghervasie
+100|1475|10 ianuarie|tr,rz|Victoria de la Vaslui, sub Ștefan cel Mare
+101|1484||tr,rz|Raiaua otomană de la Chilia
+102|1484||tr,rz|Raiaua otomană de la Cetatea Albă
+103|1512||tr,pr|Pravila de la Mănăstirea Bisericani
+104|1521||tr,cu|Scrisoarea lui Neacșu
+105|1538||tr,rz|Raiaua otomană de la Tighina
+106|1540||tr,rz|Raiaua otomană de la Brăila
+107|1557||tr,pr|Pravila de la Mănăstirea Neamțului, din porunca mitropolitului Grigore al Moldovei
+108|1558||tr,cu|Se naște Mihai Viteazul
+109|1560..1562||tr,pr|Diaconul Coresi tipărește la Brașov Pravila Sfinților Apostoli, numită și Pravila de la Ieud
+110|1561||bz,pr|Nomocanon, de Manuil Malaxos
+111|1574||tr,rz|Bătălia de la Jiliște (e înfrânt Ioan Vodă cel Viteaz, de unde rezultă condiția confirmării domniei de către sultan o dată la 3 ani)
+112|1581||tr,pr|Pravila de la Putna
+113|1592||tr,cu|Prima mențiune despre ctitorie: scrisoarea Mănăstirii Moldovița către judele Bistriței, care amintește ctitoria lui Alexandru cel Bun
+114|1593||tr|Mihai Viteazul devine domn al Țării Românești
+115|1594..1614||pr|Praxis et theoricae criminalis, de Prospero Farinacci
+116|1595||tr,pr|Așezământul lui Mihai Viteazul
+117|1600||tr|Unirea țărilor sub Mihai Viteazul
+118|1601||tr,cu|Mihai Viteazul moare
+119|1618||tr,pr|Pravila de la Bistrița Moldovei
+120|1628||co|Petition of Right
+121|1632||tr,pr|Pravila aleasă, elaborată în Moldova de logofătul Eustratie
+122|1633||tr|Executarea lui Miron Barnovschi Movilă, acuzat de trădarea Porții; de atunci confirmarea domnilor români de către Poartă devine anuală
+123|1636||tr,pr|Pravila de la Bistrița Olteniei
+124|1640||tr,pr|Pravila de la Govora (Pravila cea Mică), din porunca lui Matei Basarab, în 2 ediții identice: una în Muntenia, alta în Transilvania
+125|1645||pr|Vactiria (Cârja / Toiagul arhieresc), de Iacob de Ianina
+126|1646||tr,pr|Se tipărește pravila Cartea românească de învățătură la tipografia Mănăstirii Trei Ierarhi din Iași
+127|1642..1647||tr,cu|Letopisețul Țării Moldovei, de Grigore Ureche
+128|1652||tr,pr|Se tipărește la Târgoviște Îndreptarea legii, de Daniil Andrean Panoneanul (viitor mitropolit al Transilvaniei), din porunca lui Matei Basarab
+129|1673||cu|Se naște Dimitrie Cantemir
+130|1673||cu|Psaltirea în versuri (Dosoftei)
+131|1679||co|Habeas Corpus
+132|~1685||cu|De neamul moldovenilor, din ce țară au ieșit strămoșii lor, de Miron Costin
+133|1688||cu|Biblia lui Șerban Cantacuzino
+134|1688||tr|Începutul domniei lui Constantin Brâncoveanu
+135|1689||co|Bill of Rights
+136|1693||tr|Prima domnie a lui Dimitrie Cantemir, care durează vreo 3 săptămâni
+137|1710||tr|Începe a doua domnie a lui Dimitrie Cantemir, care îl înlocuiește pe Mavrocordat
+138|1711||tr,rz|Bătălia de la Stănilești
+139|1711||tr|Se termină domnia lui Dimitrie Cantemir
+140|1711||fr|Instaurarea regimului fanariot în Moldova
+141|1714||tr|Finalul domniei și moartea lui Constantin Brâncoveanu
+142|1714||pr|Nomocanonul lui Antim Ivireanul (Capete de poruncă), prima ediție
+143|1714..1716||cu|Descriptio Moldaviae (Descrierea Moldovei), de Dimitrie Cantemir
+144|1715||tr,rz|Raiaua otomană de la Hotin
+145|1716||fr|Instaurarea regimului fanariot în Muntenia
+146|1723||cu|Moare Dimitrie Cantemir
+147|1730||fr,pr|Se traduce din neogreacă, din porunca lui Nicolae Mavrocordat, Nomocanonul lui Gheorghe din Trapezunt
+148|1731||fr|Sistemul numirii directe a domnului de către Poartă se permanentizează (până atunci alterna cu alegerea de către Țară)
+149|1734||fr,pr|Hrisov normativ prin care se reglementează noul statut al boierimii
+150|1740||fr|În Muntenia, județul se împarte în plăși (zone de șes) și plaiuri (zone de munte)
+151|1741||fr|În Moldova, ținuturile se împart în ocoale, conduse de ocolași
+152|1741||fr,pr|Constantin Mavrocordat scrie așezământul „Constitution”
+153|1746|1 martie|fr|Constantin Mavrocordat consultă sfatul de obște asupra desființării rumâniei (iertarea de rumânie a țăranilor care aveau să se întoarcă din bejenie)
+154|1746|5 august|fr|Desființarea stării de rumânie în Muntenia prin plata a 10 taleri
+155|1749|1 iunie|fr|Așezământul din Moldova prin care se formează clăcașii
+156|1765||fr,pr|Marele paharnic Mihail Fotino întocmește un cod general în 7 cărți, Nomikon Procheiron, cu dispoziții de drept laic și canonic
+157|1767||co|Se publică Nakazul Ecaterinei a II-a cea Mare
+158|1774||rz|Tratatul de pace de la Kuciuk-Kainargi
+159|1775||fr|În Muntenia se formează un nou organ de stat, Epitropia obștirilor
+160|1775||fr,rz|Bucovina ajunge sub ocupație austriacă
+161|1775||fr|Crearea Mitropoliei Bucovinei și Galiției
+162|1775||fr,pr|Elaborarea Condicii pravilnicești din ordinul domnului Alexandru Ipsilanti
+163|1776||co|Constituția din Virginia
+164|1777||co|Constituția din New Jersey
+165|1777||fr,pr|E finalizat Nomikon Procheiron al lui Mihail Fotino
+166|1780||fr,pr|Intrarea în vigoare a Condicii pravilnicești
+167|1785||fr,pr|Nomocanonul lui Antim Ivireanul (Capete de poruncă), a doua ediție
+168|1785||fr,pr|Domnul Moldovei Alexandru Mavrocordat adoptă Sobornicescul hrisov
+169|1787||co|Constituția SUA (Philadelphia)
+170|1789||co|Declarația franceză a drepturilor omului și cetățeanului
+171|1791||co|Constituția Franței
+172|1792||rz|Tratatul de pace de la Iași
+173|1793||fr|La București apare un mare hatman pentru supravegherea călătoriilor cu poșta
+174|1794||fr|La București, ispravnicul de oraș devine vornic al poliției, cu sarcina catagrafiei (recensământului), controlului capitalei și repartizării dărilor
+175|1796||fr|Epitropia obștirilor din Muntenia e reorganizată, devenind Vornicia obștirilor
+176|1797||co,cu|Prima catedră de drept constituțional din lume (Giuseppe Compagnoni di Luzo, Ferrara)
+177|1804||fr,pr|Marele paharnic Toma Carra traduce în română Hexabiblul lui Constantin Armenopol
+178|1804||co|Codul civil napoleonian
+179|1806||fr,pr|Începe lucrarea Pandectele lui Toma Carra, din ordinul domnului Moldovei Alexandru Moruzi
+180|1809||co|Constituția din Suedia
+181|1811||co|Codul civil austriac
+182|1812||fr|Se organizează miliția în mediul rural (panduri și cătane) și gărzile orășenești în mediul urban
+183|1813||fr,pr|Domnul Scarlat Callimachi numește o comisie pentru traducerea Basilicalelor
+184|1814||co|Constituția din Norvegia
+185|1814||co|Constituția lui Ludovic al XVIII-lea
+186|1814||fr,pr|Întocmirea Manualului juridic al lui Andronache Donici
+187|1815||co|Constituția din Olanda
+188|1815||fr,pr|Domnul Scarlat Callimachi numește o comisie pentru strângerea laolaltă a tuturor legilor și obiceiurilor Moldovei
+189|1816|septembrie|fr,pr|Redactarea Legiuirii Caragea
+190|1817||fr|Anaforaua Obșteștii Adunări a Moldovei către Scarlat Callimachi, care arată cum Dragoș Vodă a lăsat pământul celor care îl stăpâneau
+191|1817|1 iulie|fr,pr|Promulgarea Codului Callimachi
+192|1818|februarie – iunie|fr,pr|Legiuirea Caragea e supusă dezbaterii în Sfatul de obște
+193|1818|9 august|fr,pr|Legiuirea Caragea e promulgată prin hrisov domnesc
+194|1818|1 septembrie|fr,pr|Intrarea în vigoare a Legiuirii Caragea
+195|1821||mo,rz|Revoluția lui Tudor Vladimirescu
+196|1826||mo,rz|Convenția de la Akkerman
+197|1829||mo,rz|Tratatul de pace de la Adrianopol
+198|1830||co|Charta franceză
+199|1832|1 ianuarie|mo,pr|Intrarea în vigoare a Regulamentului Organic al Moldovei, care stabilește o comisie pentru traducerea Codului Callimachi în română
+200|1833|noiembrie|mo,pr|Se formează comisia de traducere și se publică traducerea Codului Callimachi
+201|1835||mo|Convenție prin care sunt eliminate o parte din prohibițiile vamale dintre Muntenia și Moldova
+202|1836||mo|Domnul Alexandru Ghica acordă Brăilei statutul de porto-franco (zonă liberă, scutită de taxe vamale)
+203|1837||mo|Domnul Mihail Sturdza acordă Galațiului statutul de porto-franco (zonă liberă, scutită de taxe vamale)
+204|1840||co|Tratatul de la Waitangi (legi fundamentale în Noua Zeelandă)
+205|1847||mo|Noua convenție vamală bilaterală prin care schimbul de mărfuri dintre Muntenia și Moldova e complet liberalizat
+206|1848||co|Constituția regală a Italiei
+207|1853|30 martie|cu|Se naște Vincent van Gogh
+208|1855||mo|Desființarea robiei în Moldova
+209|1856||mo|Desființarea robiei în Muntenia
+210|1859||mo|Unirea Principatelor sub Alexandru Ioan I
+211|1859|decembrie|mo|Alexandru Ioan I, sub influența liberalismului lui Ion Ghica, precizează că nu vrea să admită niciun „soi de sistem proteguitor” (protecționist)
+212|1864||mo,co,cu|Prima catedră de drept constituțional în România (A. Codrescu)
+213|1864||mo|Reforma agrară
+214|1865||mo,pr|Codul civil al lui Cuza
+215|1866|ianuarie|cu|Debutul literar al lui Eminescu: „La mormântul lui Aron Pumnul” și „De-aș avea” (în revista Familia)
+216|1866||cu|Dostoievski scrie „Jucătorul”
+217|1866|11 februarie|mo|Alexandru Ioan Cuza abdică
+218|1866|19 martie|mo|Vizita lui I. C. Brătianu la Düsseldorf pentru a obține acceptul prințului Carol de a deveni domnul României
+219|1866|1 aprilie|mo,cu|Ia naștere Societatea Literară Română (viitoarea Academie Română), cu I. Heliade-Rădulescu primul președinte
+220|1866|10 mai|mo|Carol I ajunge la București
+221|1866|1 iulie|mo,co|Carol I promulgă Constituțiunea Principatelor Unite Române
+222|1866|20 iulie|cu|Moare Georg Friedrich Riemann
+223|1866|20 septembrie|cu|Se naște George Coșbuc
+224|1866|21 septembrie|cu|Se naște H. G. Wells
+225|1870|22 aprilie|cu|Se naște Vladimir Lenin
+226|1870|9 iunie|cu|Moare Charles Dickens
+227|1870|5 decembrie|cu|Moare Alexandre Dumas
+228|1871|11 aprilie|cu|Se naște Theodor Pallady
+229|1871|5 iunie|cu|Se naște Nicolae Iorga
+230|1871|10 iulie|cu|Se naște Marcel Proust
+231|1872|18 mai|cu|Se naște Bertrand Russell
+232|1872|10 septembrie|cu,mo|Moare Avram Iancu
+233|1873||rd,cu|Theodor Mommsen traduce tripticele din Transilvania și le publică în Corpus Inscriptionum Latinarum
+234|1873||cu|Se formează capitala Budapesta, din Buda, Pesta și Óbuda
+235|1873||cu|Moare John Stuart Mill
+236|1873|8 ianuarie|cu,mo|Se naște Iuliu Maniu
+237|1873|9 ianuarie|cu|Moare Napoleon al III-lea, ultimul împărat al Franței
+238|1873|1 aprilie|cu|Se naște Serghei Rahmaninov
+239|1873|15 mai|mo|Moare Alexandru Ioan Cuza
+240|1888||cu|Van Gogh pictează „Floarea-soarelui”
+241|1889||co|Constituția din Japonia
+242|1890|29 iulie|cu|Moare Vincent van Gogh
+243|1906||co|Constituția din China
+244|1907||co|Independența Noii Zeelande
+245|1921||pr|E descoperită Pravila de la Ieud
+246|1948||co|Independența Israelului
+247|1969||mo,pr|Codurile Dongoroz
+248|1992||co|Adoptarea celor 3 legi fundamentale în Israel
