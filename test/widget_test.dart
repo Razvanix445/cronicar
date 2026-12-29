@@ -13,6 +13,7 @@ import 'package:cartonase_istorie/screens/library.dart';
 import 'package:cartonase_istorie/store.dart';
 import 'package:cartonase_istorie/sync.dart';
 import 'package:cartonase_istorie/ui.dart';
+import 'package:cartonase_istorie/year_range.dart';
 import 'package:flutter/material.dart' hide Page;
 import 'package:flutter_test/flutter_test.dart';
 
@@ -153,6 +154,54 @@ void main() {
     await tester.tap(find.text('Culoarea originală'));
     await tester.pumpAndSettle();
     expect(Panel.type.of(store), Panel.type.original);
+    expect(tester.takeException(), isNull);
+  });
+
+  test('intervalul de ani filtrează întrebările', () {
+    final store = Store(seed());
+    expect(store.entriesIn({}).length, 248);
+    final list = store.entriesIn({'pr'}, const YearRange(1600, 1700));
+    expect(list, isNotEmpty);
+    expect(
+        list.every((e) =>
+            e.domains.contains('pr') &&
+            e.year.years.any((y) => y >= 1594 && y <= 1700)),
+        isTrue);
+    // Capete inversate, un singur capăt, ani î.Hr. și intervale suprapuse.
+    expect(store.entriesIn({'pr'}, const YearRange(1700, 1600)).length,
+        list.length);
+    expect(
+        const YearRange(-200, -100).contains(YearValue.parse('-168')), isTrue);
+    expect(
+        const YearRange(null, -100).contains(YearValue.parse('14')), isFalse);
+    expect(const YearRange(690, 700).contains(YearValue.parse('685..695')),
+        isTrue);
+  });
+
+  testWidgets('anii scriși în Joacă ajung în joc', (tester) async {
+    final store = Store(seed());
+    await show(
+        tester,
+        HomeScreen(
+            store: store,
+            sync: Sync(store),
+            reminders: Reminders(store, () {})));
+    await tester.tap(find.descendant(
+        of: find.byType(NavigationBar), matching: find.text('Joacă')));
+    await tester.pumpAndSettle();
+    final scroll = find.byType(Scrollable).first;
+    await tester.scrollUntilVisible(find.text('Până la anul'), 200,
+        scrollable: scroll);
+    await tester.enterText(find.byType(TextField).first, '1969');
+    await tester.enterText(find.byType(TextField).last, '1992');
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(find.text('Scrie anul'), 200,
+        scrollable: scroll);
+    expect(find.text('2 entry-uri în joc'), findsOneWidget);
+    await tester.tap(find.text('Scrie anul'));
+    await tester.pumpAndSettle();
+    final game = tester.widget<GameScreen>(find.byType(GameScreen));
+    expect((game.range.from, game.range.to), (1969, 1992));
     expect(tester.takeException(), isNull);
   });
 

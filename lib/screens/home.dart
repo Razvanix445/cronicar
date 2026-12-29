@@ -8,6 +8,7 @@ import '../notifications.dart';
 import '../store.dart';
 import '../sync.dart';
 import '../ui.dart';
+import '../year_range.dart';
 import 'games.dart';
 import 'info.dart';
 import 'library.dart';
@@ -34,8 +35,15 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   int _tab = 0;
   Set<String> _domains = {};
+  final _years = YearRangeInput();
 
   Store get _store => widget.store;
+
+  @override
+  void dispose() {
+    _years.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) => Backdrop(
@@ -86,10 +94,13 @@ class _HomeScreenState extends State<HomeScreen> {
   void _open(Widget screen) =>
       Navigator.push(context, MaterialPageRoute<void>(builder: (_) => screen));
 
-  void _start(int game, Set<String> domains) => _open(switch (game) {
-        0 => GameScreen(store: _store, mode: Mode.flip, domains: domains),
-        1 => GameScreen(store: _store, mode: Mode.type, domains: domains),
-        _ => OrderScreen(store: _store, domains: domains),
+  void _start(int game, Set<String> domains, YearRange range) =>
+      _open(switch (game) {
+        0 => GameScreen(
+            store: _store, mode: Mode.flip, domains: domains, range: range),
+        1 => GameScreen(
+            store: _store, mode: Mode.type, domains: domains, range: range),
+        _ => OrderScreen(store: _store, domains: domains, range: range),
       });
 
   // ---------------- Acasă ----------------
@@ -279,7 +290,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   /// Bloc colorat de joc, cu un simbol mare decupat în colț.
   Widget _mode(int game, String title, String subtitle, Set<String> domains,
-      {double height = 140}) {
+      {double height = 140, bool useYears = false}) {
     const icons = [Icons.style, Icons.draw, Icons.hourglass_bottom];
     const panels = [Panel.flip, Panel.type, Panel.order];
     final icon = icons[game];
@@ -298,7 +309,8 @@ class _HomeScreenState extends State<HomeScreen> {
               colors: [a, b]),
         ),
         child: InkWell(
-          onTap: () => _start(game, domains),
+          onTap: () =>
+              _start(game, domains, useYears ? _years.range : YearRange.all),
           // Înălțime minimă: cu text mărit, blocul crește în loc să taie.
           child: ConstrainedBox(
             constraints:
@@ -383,25 +395,41 @@ class _HomeScreenState extends State<HomeScreen> {
   void _sheet(Domain d) => showModalBottomSheet<void>(
         context: context,
         showDragHandle: true,
+        isScrollControlled: true,
         builder: (c) => SafeArea(
-          child: Column(mainAxisSize: MainAxisSize.min, children: [
-            Text(d.name,
-                style: serif.copyWith(fontSize: 22, color: domainColor(d.id))),
-            Text('${_store.entriesIn({d.id}).length} entry-uri'),
-            for (final (i, icon, label) in const [
-              (0, Icons.style, 'Întoarce cartonașul'),
-              (1, Icons.draw, 'Scrie anul'),
-              (2, Icons.hourglass_bottom, 'Cronologia'),
-            ])
-              ListTile(
-                leading: Icon(icon, color: domainColor(d.id)),
-                title: Text(label),
-                onTap: () {
-                  Navigator.pop(c);
-                  _start(i, {d.id});
-                },
-              ),
-          ]),
+          child: SingleChildScrollView(
+            // Loc pentru tastatură când scrie anii.
+            padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(c).bottom),
+            child: ListenableBuilder(
+              listenable: _years,
+              builder: (_, __) =>
+                  Column(mainAxisSize: MainAxisSize.min, children: [
+                Text(d.name,
+                    style:
+                        serif.copyWith(fontSize: 22, color: domainColor(d.id))),
+                Text('${_store.entriesIn({
+                      d.id
+                    }, _years.range).length} entry-uri în joc'),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+                  child: YearRangeFields(_years),
+                ),
+                for (final (i, icon, label) in const [
+                  (0, Icons.style, 'Întoarce cartonașul'),
+                  (1, Icons.draw, 'Scrie anul'),
+                  (2, Icons.hourglass_bottom, 'Cronologia'),
+                ])
+                  ListTile(
+                    leading: Icon(icon, color: domainColor(d.id)),
+                    title: Text(label),
+                    onTap: () {
+                      Navigator.pop(c);
+                      _start(i, {d.id}, _years.range);
+                    },
+                  ),
+              ]),
+            ),
+          ),
         ),
       );
 
@@ -419,7 +447,6 @@ class _HomeScreenState extends State<HomeScreen> {
               final chosen = _domains.intersection(ids);
               return ListView(children: [
                 _heading('Din ce domenii?'),
-                Text('${_store.entriesIn(chosen).length} entry-uri în joc'),
                 const SizedBox(height: 10),
                 DomainFilter(
                   domains: _store.domains,
@@ -427,13 +454,27 @@ class _HomeScreenState extends State<HomeScreen> {
                   onChanged: (v) => setState(() => _domains = v),
                 ),
                 const SizedBox(height: 20),
+                _heading('Între ce ani?'),
+                const Text('Lasă gol ca să iei toți anii.'),
+                const SizedBox(height: 10),
+                YearRangeFields(_years),
+                const SizedBox(height: 12),
+                ListenableBuilder(
+                  listenable: _years,
+                  builder: (_, __) => Text(
+                      '${_store.entriesIn(chosen, _years.range).length} entry-uri în joc',
+                      style: serif.copyWith(fontSize: 18)),
+                ),
+                const SizedBox(height: 12),
                 _mode(0, 'Întoarce cartonașul', 'Vezi anul, spui povestea',
-                    chosen),
+                    chosen,
+                    useYears: true),
                 const SizedBox(height: 14),
-                _mode(
-                    1, 'Scrie anul', 'Vezi evenimentul, tastezi anul', chosen),
+                _mode(1, 'Scrie anul', 'Vezi evenimentul, tastezi anul', chosen,
+                    useYears: true),
                 const SizedBox(height: 14),
-                _mode(2, 'Cronologia', 'Pune 5 evenimente în ordine', chosen),
+                _mode(2, 'Cronologia', 'Pune 5 evenimente în ordine', chosen,
+                    useYears: true),
               ]);
             },
           ),

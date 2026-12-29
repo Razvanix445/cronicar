@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 
 import 'logic.dart';
 import 'models.dart';
+import 'year_range.dart';
 
 /// O modificare făcută de utilizator. Aceeași formă local și în cloud.
 class Rec {
@@ -175,10 +176,14 @@ class Store extends ChangeNotifier {
 
   String newId() => 'u${DateTime.now().microsecondsSinceEpoch}';
 
-  /// Entry-urile din domeniile alese (set gol = toate).
-  List<Entry> entriesIn(Set<String> domainIds) => domainIds.isEmpty
-      ? entries
-      : entries.where((e) => e.domains.any(domainIds.contains)).toList();
+  /// Entry-urile din domeniile alese (set gol = toate) și din intervalul de ani.
+  List<Entry> entriesIn(Set<String> domainIds,
+          [YearRange range = YearRange.all]) =>
+      entries
+          .where((e) =>
+              (domainIds.isEmpty || e.domains.any(domainIds.contains)) &&
+              range.contains(e.year))
+          .toList();
 
   /// Cartonașe de an: anul -> evenimentele din acel an.
   Map<String, List<Entry>> yearCards(List<Entry> list) {

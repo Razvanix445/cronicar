@@ -8,6 +8,7 @@ import '../logic.dart';
 import '../models.dart';
 import '../store.dart';
 import '../ui.dart';
+import '../year_range.dart';
 
 const roundSize = 20;
 
@@ -18,11 +19,13 @@ class GameScreen extends StatefulWidget {
     required this.store,
     required this.mode,
     required this.domains,
+    this.range = YearRange.all,
   });
 
   final Store store;
   final Mode mode;
   final Set<String> domains;
+  final YearRange range;
 
   @override
   State<GameScreen> createState() => _GameScreenState();
@@ -50,7 +53,7 @@ class _GameScreenState extends State<GameScreen> {
   @override
   void initState() {
     super.initState();
-    final list = _store.entriesIn(widget.domains);
+    final list = _store.entriesIn(widget.domains, widget.range);
     _cards = _isFlip
         ? _store.yearCards(list)
         : {
@@ -128,7 +131,7 @@ class _GameScreenState extends State<GameScreen> {
       body: Page(
         child: _cards.isEmpty
             ? const Center(
-                child: Text('Nu există entry-uri în domeniile alese.'))
+                child: Text('Nu există entry-uri în domeniile și anii aleși.'))
             : _done >= roundSize
                 ? _summary()
                 : Column(children: [
@@ -370,9 +373,14 @@ class _GameScreenState extends State<GameScreen> {
 
 /// Aranjează 5 evenimente în ordine cronologică.
 class OrderScreen extends StatefulWidget {
-  const OrderScreen({super.key, required this.store, required this.domains});
+  const OrderScreen(
+      {super.key,
+      required this.store,
+      required this.domains,
+      this.range = YearRange.all});
   final Store store;
   final Set<String> domains;
+  final YearRange range;
 
   @override
   State<OrderScreen> createState() => _OrderScreenState();
@@ -389,7 +397,8 @@ class _OrderScreenState extends State<OrderScreen> {
   }
 
   void _deal() {
-    final pool = [...widget.store.entriesIn(widget.domains)]..shuffle(Random());
+    final pool = [...widget.store.entriesIn(widget.domains, widget.range)]
+      ..shuffle(Random());
     final years = <int>{};
     _items = [
       for (final e in pool)
@@ -412,7 +421,9 @@ class _OrderScreenState extends State<OrderScreen> {
       appBar: AppBar(title: const Text('Cronologia')),
       body: Page(
         child: _items.length < 2
-            ? const Center(child: Text('Alege mai multe domenii.'))
+            ? const Center(
+                child: Text(
+                    'E nevoie de măcar 2 ani diferiți: lărgește alegerea.'))
             : Stack(children: [
                 Column(children: [
                   const Text('Trage-le în ordine: cel mai vechi sus.'),
